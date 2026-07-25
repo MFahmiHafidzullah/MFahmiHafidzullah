@@ -36,6 +36,6 @@ I'm **Muhammad Fahmi Hafidzullah**
 
 📧 fahmihafidzullah@gmail.com
 
-💼 LinkedIn
+💼 www.linkedin.com/in/muhammad-fahmi-hafidzullah
 
 🌐 Portfolio
